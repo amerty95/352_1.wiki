@@ -1,0 +1,2 @@
+Hi, I am Mert.
+I live in İstanbul, I graduated from Kabataş Erkek Lisesi. This is my 3rd year in Boğaziçi Computer Engineering. I am interested in computer games, e-sport, animes, science fiction, comics.
